@@ -1,0 +1,18 @@
+# Python artefacts
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+
+# macOS
+.DS_Store
+
+# Generated analytics outputs
+ml_player_scores.csv
+rr_team_gap_analysis.json
+rr_auction_shortlist_ml.csv
+rr_auction_strategy.pdf
+
+# Archives and large data extracts
+*.zip
